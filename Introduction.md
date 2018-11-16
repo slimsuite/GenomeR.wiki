@@ -11,5 +11,4 @@ Below is a list of algorithms included:
 
 ## What to read next?
 
-* See [Installing Dependencies](Installation.md) to install the 
-dependencies of GenomeR 
+To start and run GenomeR, read the [Tutorial](Tutorial.md)
