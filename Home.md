@@ -1,4 +1,4 @@
-# Welcome to GenomeR Wiki
+# Welcome to GenomeR Wiki!
 
 * What is GenomeR? See [Introduction](Introduction.md)
 * To start and run GenomeR, read the [Tutorial](Tutorial.md)
